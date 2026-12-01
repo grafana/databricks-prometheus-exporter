@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	dbsql "github.com/databricks/databricks-sql-go"
-	"github.com/databricks/databricks-sql-go/auth/oauth/m2m"
+	dbsql "github.com/databricks/databricks-sql-go/v2"
+	"github.com/databricks/databricks-sql-go/v2/auth/oauth/m2m"
 	"github.com/prometheus/client_golang/prometheus"
 )
 
