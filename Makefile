@@ -73,7 +73,7 @@ GOVULNCHECK    = $(FIRST_GOPATH)/bin/govulncheck
 .PHONY: vuln-check
 vuln-check:
 	@echo ">> Running govulncheck..."
-	@command -v $(GOVULNCHECK) >/dev/null 2>&1 || { echo "govulncheck not installed. Install: go install golang.org/x/vuln/cmd/govulncheck@617f44b718537dccdea1915395650e0529e3b72e # v1.7.0"; exit 1; }
+	@command -v $(GOVULNCHECK) >/dev/null 2>&1 || { echo "govulncheck not installed. Install: go install golang.org/x/vuln/cmd/govulncheck@ef4cb2f7cae47fe3e21fc596455f694951867b29 # v1.10.0"; exit 1; }
 	$(GOVULNCHECK) ./...
 	@echo ">> govulncheck passed!"
 
